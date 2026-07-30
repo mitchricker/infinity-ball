@@ -1,0 +1,32 @@
+{
+  "name": "Scientific Method",
+  "id": "science",
+  "version": 1,
+  "author": "mjr",
+  "responses": [
+    {
+      "category": "yes",
+      "text": "The evidence supports this hypothesis."
+    },
+    {
+      "category": "yes",
+      "text": "Probability favors a positive result."
+    },
+    {
+      "category": "unclear",
+      "text": "More data is required."
+    },
+    {
+      "category": "unclear",
+      "text": "The sample size is insufficient."
+    },
+    {
+      "category": "no",
+      "text": "The hypothesis is not supported."
+    },
+    {
+      "category": "no",
+      "text": "The results contradict this prediction."
+    }
+  ]
+}

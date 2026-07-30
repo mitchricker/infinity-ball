@@ -1,0 +1,46 @@
+{
+  "name": "Pirate Speak",
+  "id": "pirate",
+  "version": 1,
+  "author": "mjr",
+  "responses": [
+    {
+      "category": "yes",
+      "text": "Aye, that be the way."
+    },
+    {
+      "category": "yes",
+      "text": "The winds favor ye."
+    },
+    {
+      "category": "yes",
+      "text": "Full sail ahead!"
+    },
+    {
+      "category": "yes",
+      "text": "The treasure map points true."
+    },
+
+    {
+      "category": "unclear",
+      "text": "The fog hides the answer."
+    },
+    {
+      "category": "unclear",
+      "text": "Ask again when the tide turns."
+    },
+
+    {
+      "category": "no",
+      "text": "Nay, that ship has sailed."
+    },
+    {
+      "category": "no",
+      "text": "The sea says no."
+    },
+    {
+      "category": "no",
+      "text": "Walk the plank away from that idea."
+    }
+  ]
+}

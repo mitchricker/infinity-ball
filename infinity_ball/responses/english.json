@@ -1,0 +1,90 @@
+{
+  "name": "Standard English",
+  "id": "standard-english",
+  "version": 1,
+  "author": "mjr",
+  "responses": [
+    {
+      "category": "yes",
+      "text": "Yes."
+    },
+    {
+      "category": "yes",
+      "text": "Absolutely."
+    },
+    {
+      "category": "yes",
+      "text": "Without question."
+    },
+    {
+      "category": "yes",
+      "text": "Everything points to yes."
+    },
+    {
+      "category": "yes",
+      "text": "The odds are in your favor."
+    },
+    {
+      "category": "yes",
+      "text": "It seems likely."
+    },
+    {
+      "category": "yes",
+      "text": "I'd count on it."
+    },
+    {
+      "category": "yes",
+      "text": "All signs are positive."
+    },
+    {
+      "category": "yes",
+      "text": "That looks promising."
+    },
+    {
+      "category": "yes",
+      "text": "Go for it."
+    },
+
+    {
+      "category": "unclear",
+      "text": "Ask again later."
+    },
+    {
+      "category": "unclear",
+      "text": "The answer isn't clear yet."
+    },
+    {
+      "category": "unclear",
+      "text": "Too many unknowns."
+    },
+    {
+      "category": "unclear",
+      "text": "The outcome is uncertain."
+    },
+    {
+      "category": "unclear",
+      "text": "Try again after some time."
+    },
+
+    {
+      "category": "no",
+      "text": "No."
+    },
+    {
+      "category": "no",
+      "text": "Definitely not."
+    },
+    {
+      "category": "no",
+      "text": "The outlook isn't good."
+    },
+    {
+      "category": "no",
+      "text": "I wouldn't expect it."
+    },
+    {
+      "category": "no",
+      "text": "Don't count on it."
+    }
+  ]
+}
