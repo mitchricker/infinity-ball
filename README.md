@@ -39,7 +39,7 @@ Requirements:
 
 Clone or download the project:
 
-    #TODO
+    git clone https://github.com/mitchricker/infinity-ball.git
 
 Run:
 
